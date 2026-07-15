@@ -1,9 +1,8 @@
 public class Main {
     public static void main(String[] args) {
 
-        int number = 13;
+        int number = 12;
         factorialN(number);
-
     }
     public static void factorialN(int n) {
         if (n >= 13) {
